@@ -8,7 +8,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 aidoku = { git = "https://github.com/Aidoku/aidoku-rs.git" }
-wasmi = { version = "=2.0.0", default-features = false, features = ["stable", "validate", "portable-dispatch", "libm", "prefer-btree-collections"] }
+wasmi = { version = "=2.0.6", default-features = false, features = ["stable", "validate", "portable-dispatch", "libm", "prefer-btree-collections"] }
 
 [dev-dependencies]
 aidoku = { git = "https://github.com/Aidoku/aidoku-rs.git", features = ["test"] }
